@@ -22,7 +22,7 @@ header a.ig{font-size:14px;color:var(--mut);text-decoration:none}
 .tag{display:inline-block;background:var(--acc);color:var(--dark);font-weight:800;font-size:12px;letter-spacing:.1em;padding:7px 14px;border-radius:99px;margin-bottom:16px}
 h1{font-size:clamp(32px,6vw,52px);line-height:1.06;color:var(--dark);letter-spacing:-.02em;max-width:760px}
 .lead{font-size:18px;color:var(--mut);margin:16px 0 0;max-width:640px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.grid{display:grid;grid-template-columns:1fr;gap:22px}@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
 .card{background:var(--white);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(31,42,36,.08);display:flex;flex-direction:column}
 .card img{width:100%;display:block;aspect-ratio:1/1;object-fit:cover}
 .card .in{padding:22px 22px 24px;display:flex;flex-direction:column;flex:1}
@@ -66,6 +66,36 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 
 <div class="grid">
 <div class="card">
+<img src="img/pack50.jpg" alt="Capa do Pack 50 Posts">
+<div class="in">
+<h2>Pack 50 Posts</h2>
+<div class="sub">Feed pronto para 10 semanas, editável no Canva</div>
+<ul>
+<li>50 posts com ganchos fortes, texto curto e direto</li>
+<li>Mitos, trocas, marmita, mercado, comportamento e bastidores</li>
+<li>50 legendas prontas e calendário de 10 semanas</li>
+<li>Espaço para a sua logo e o seu @</li>
+</ul>
+<div class="price"><b>R$ 14,90</b><span>pagamento único</span></div>
+<a class="btn" href="https://pay.kiwify.com.br/DCo16Jo">Quero os 50 posts</a>
+</div>
+</div>
+<div class="card">
+<img src="img/plano-pronto.jpg" alt="Capa do produto Plano Pronto">
+<div class="in">
+<h2>Plano Pronto</h2>
+<div class="sub">Modelo profissional editável + 16 dietas acessíveis</div>
+<ul>
+<li>Modelo de plano de 12 páginas, editável no Canva</li>
+<li>16 cardápios de 1.200 a 3.000 kcal, em gramas e medida caseira</li>
+<li>Trocas, kcal e macros pela TACO e lista de compras com custo da semana</li>
+<li>Bônus: 10 posts prontos com legendas</li>
+</ul>
+<div class="price"><b>R$ 19,90</b><span>pagamento único</span></div>
+<a class="btn" href="https://pay.kiwify.com.br/ihcuGZj">Quero o Plano Pronto</a>
+</div>
+</div>
+<div class="card">
 <img src="img/adeus-mensalidade.jpg" alt="Capa do produto Adeus, Mensalidade">
 <div class="in">
 <h2>Adeus, Mensalidade</h2>
@@ -94,37 +124,6 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 <a class="btn" href="https://pay.kiwify.com.br/NtaMJEr">Quero a planilha</a>
 </div>
 </div>
-
-<div class="card">
-<img src="img/plano-pronto.jpg" alt="Capa do produto Plano Pronto">
-<div class="in">
-<h2>Plano Pronto</h2>
-<div class="sub">Modelo profissional editável + 16 dietas acessíveis</div>
-<ul>
-<li>Modelo de plano de 12 páginas, editável no Canva</li>
-<li>16 cardápios de 1.200 a 3.000 kcal, em gramas e medida caseira</li>
-<li>Trocas, kcal e macros pela TACO e lista de compras com custo da semana</li>
-<li>Bônus: 10 posts prontos com legendas</li>
-</ul>
-<div class="price"><b>R$ 19,90</b><span>pagamento único</span></div>
-<a class="btn" href="https://pay.kiwify.com.br/ihcuGZj">Quero o Plano Pronto</a>
-</div>
-</div>
-<div class="card">
-<img src="img/pack50.jpg" alt="Capa do Pack 50 Posts">
-<div class="in">
-<h2>Pack 50 Posts</h2>
-<div class="sub">Feed pronto para 10 semanas, editável no Canva</div>
-<ul>
-<li>50 posts com ganchos fortes, texto curto e direto</li>
-<li>Mitos, trocas, marmita, mercado, comportamento e bastidores</li>
-<li>50 legendas prontas e calendário de 10 semanas</li>
-<li>Espaço para a sua logo e o seu @</li>
-</ul>
-<div class="price"><b>R$ 14,90</b><span>pagamento único</span></div>
-<a class="btn" href="https://pay.kiwify.com.br/DCo16Jo">Quero os 50 posts</a>
-</div>
-</div>
 <div class="card">
 <img src="img/agenda-inteligente.jpg" alt="Capa do app Agenda Inteligente">
 <div class="in">
@@ -143,7 +142,7 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 </div>
 </div>
 
-<div class="combo"><div class="ic">+</div><div><b>Leve junto e economize:</b> comprando a planilha, o Plano Pronto sai por <b>+ R$ 14,90</b>, o Pack 50 Posts por <b>+ R$ 9,90</b> e a Agenda Inteligente por <b>+ R$ 24,90</b> no checkout.</div></div>
+<div class="combo"><div class="ic">+</div><div><b>Leve junto e economize:</b> no checkout de qualquer produto, os outros aparecem com desconto para você adicionar com um clique.</div></div>
 
 <section class="bonus">
 <h3>Alguns dos posts prontos</h3>
