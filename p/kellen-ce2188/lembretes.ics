@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nutrilucas//plano//PT
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:kellen-ce2188-ref0@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T050000
+DTEND;TZID=America/Sao_Paulo:20261202T051500
+RRULE:FREQ=DAILY
+SUMMARY:Café da manhã (plano)
+DESCRIPTION:1 pão francês (50 g) · 2 ovos (100 g) · 1 copo de leite (200 ml) · 1 fatia média de mamão (170 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do café da manhã
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kellen-ce2188-ref1@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T093000
+DTEND;TZID=America/Sao_Paulo:20261202T094500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche no trabalho (plano)
+DESCRIPTION:1 pote de iogurte natural (170 g) · Morangos picados (100 g\, cerca de 7 unidades) · ½ colher de sopa de mel (8 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche no trabalho
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kellen-ce2188-ref2@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T123000
+DTEND;TZID=America/Sao_Paulo:20261202T124500
+RRULE:FREQ=DAILY
+SUMMARY:Almoço (plano)
+DESCRIPTION:4 colheres de sopa cheias de arroz (100 g) · 1 concha média de feijão (86 g) · 1 filé médio de frango (100 g) · 3 colheres de sopa cheias de legumes cozidos (75 g) · Salada de folhas (30 g\, pode repetir à vontade) · 2 colheres de chá de azeite ou óleo (8 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do almoço
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kellen-ce2188-ref3@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T160000
+DTEND;TZID=America/Sao_Paulo:20261202T161500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche da tarde (plano)
+DESCRIPTION:1 pão francês (50 g) · 1 fatia média de queijo minas (30 g) · 1 maçã média (130 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche da tarde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kellen-ce2188-ref4@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T203000
+DTEND;TZID=America/Sao_Paulo:20261202T204500
+RRULE:FREQ=DAILY
+SUMMARY:Jantar (wrap) (plano)
+DESCRIPTION:2 rap10 (70 g) · 3 colheres de sopa cheias de frango desfiado (75 g) · 1 fatia média de queijo minas (30 g) · Salada de folhas (30 g\, pode repetir à vontade) · 2 rodelas de tomate (50 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do jantar (wrap)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kellen-ce2188-ref5@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261202T220000
+DTEND;TZID=America/Sao_Paulo:20261202T221500
+RRULE:FREQ=DAILY
+SUMMARY:Ceia (plano)
+DESCRIPTION:1 copo de leite (200 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do ceia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:kellen-ce2188-relatorio@nutrilucas
+DTSTAMP:20261202T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261206T190000
+DTEND;TZID=America/Sao_Paulo:20261206T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Enviar meu relatório da semana para o Lucas
+DESCRIPTION:Abra o app e toque em Enviar meu relatório: https://nutrilucasrodrigues.github.io/p/kellen-ce2188/
+URL:https://nutrilucasrodrigues.github.io/p/kellen-ce2188/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora de enviar seu relatório da semana para o Lucas
+END:VALARM
+END:VEVENT
+END:VCALENDAR
