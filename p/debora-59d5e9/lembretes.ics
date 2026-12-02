@@ -13,9 +13,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:debora-59d5e9-ref0@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T063000
-DTEND;TZID=America/Sao_Paulo:20261202T064500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T063000
+DTEND;TZID=America/Sao_Paulo:20261203T064500
 RRULE:FREQ=DAILY
 SUMMARY:Café antes da escola (plano)
 DESCRIPTION:1 pão francês (50 g) · 1 ovo (50 g) · ¾ de copo de leite (150 ml) · 1 colher de sopa de achocolatado (10 g)
@@ -27,9 +27,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:debora-59d5e9-ref1@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T090000
-DTEND;TZID=America/Sao_Paulo:20261202T091500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T090000
+DTEND;TZID=America/Sao_Paulo:20261203T091500
 RRULE:FREQ=DAILY
 SUMMARY:Lanche da escola (plano)
 DESCRIPTION:1 pote de iogurte natural (170 g) · Morangos picados (100 g\, cerca de 7 unidades) · ½ colher de sopa de mel (8 g) · 1 banana média (80 g)
@@ -41,9 +41,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:debora-59d5e9-ref2@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T120000
-DTEND;TZID=America/Sao_Paulo:20261202T121500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T120000
+DTEND;TZID=America/Sao_Paulo:20261203T121500
 RRULE:FREQ=DAILY
 SUMMARY:Almoço (plano)
 DESCRIPTION:9 colheres de sopa cheias de arroz (225 g) · 2 colheres de sopa cheias de frango desfiado (50 g) · 2 batatas médias cozidas (200 g) · 3 colheres de sopa cheias de legumes cozidos (75 g) · Salada de folhas (30 g\, pode repetir à vontade) · 2 colheres de chá de azeite ou óleo (8 g)
@@ -55,9 +55,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:debora-59d5e9-ref3@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T163000
-DTEND;TZID=America/Sao_Paulo:20261202T164500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T163000
+DTEND;TZID=America/Sao_Paulo:20261203T164500
 RRULE:FREQ=DAILY
 SUMMARY:Lanche antes do treino (plano)
 DESCRIPTION:1 pão francês (50 g) · 1 ovo (50 g) · 1 fatia média de queijo minas (30 g) · 1 maçã média (130 g)
@@ -69,9 +69,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:debora-59d5e9-ref4@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T193500
-DTEND;TZID=America/Sao_Paulo:20261202T195000
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T193500
+DTEND;TZID=America/Sao_Paulo:20261203T195000
 RRULE:FREQ=DAILY
 SUMMARY:Entre os treinos (plano)
 DESCRIPTION:1 banana média (80 g) · 1 pão francês (50 g) · 1 fatia média de queijo minas (30 g)
@@ -83,9 +83,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:debora-59d5e9-ref5@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T220000
-DTEND;TZID=America/Sao_Paulo:20261202T221500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T220000
+DTEND;TZID=America/Sao_Paulo:20261203T221500
 RRULE:FREQ=DAILY
 SUMMARY:Jantar (wrap) (plano)
 DESCRIPTION:2 rap10 (70 g) · 1 colher de sopa cheia de frango desfiado (25 g) · 1 ovo (50 g) · Salada de folhas (30 g\, pode repetir à vontade) · 1 copo de leite (200 ml)
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:debora-59d5e9-relatorio@nutrilucas
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=America/Sao_Paulo:20261206T190000
 DTEND;TZID=America/Sao_Paulo:20261206T191500
 RRULE:FREQ=WEEKLY;BYDAY=SU

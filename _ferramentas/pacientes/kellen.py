@@ -17,7 +17,7 @@ P = {'nome': 'Kellen',
             'n': 'Lanche no trabalho',
             's': 'leve no pote e coma no meio da manhã',
             'i': ['1 pote de iogurte natural (170 g)', 'Morangos picados (100 g, cerca de 7 unidades)', '½ colher de sopa de mel (8 g)'],
-            't': '1 pote de iogurte natural (170 g) ↔ ¾ de copo de leite (100 ml) · Morangos picados (100 g, cerca de 7 unidades) ↔ 1 banana média (80 g) ↔ 1 '
+            't': '1 pote de iogurte natural (170 g) ↔ ½ copo de leite (100 ml) · Morangos picados (100 g, cerca de 7 unidades) ↔ 1 banana média (80 g) ↔ 1 '
                  'fatia média de mamão (170 g)'},
            {'h': '12:30',
             'n': 'Almoço',

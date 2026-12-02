@@ -13,9 +13,9 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:kellen-ce2188-ref0@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T050000
-DTEND;TZID=America/Sao_Paulo:20261202T051500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T050000
+DTEND;TZID=America/Sao_Paulo:20261203T051500
 RRULE:FREQ=DAILY
 SUMMARY:Café da manhã (plano)
 DESCRIPTION:1 pão francês (50 g) · 2 ovos (100 g) · 1 copo de leite (200 ml) · 1 fatia média de mamão (170 g)
@@ -27,9 +27,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kellen-ce2188-ref1@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T093000
-DTEND;TZID=America/Sao_Paulo:20261202T094500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T093000
+DTEND;TZID=America/Sao_Paulo:20261203T094500
 RRULE:FREQ=DAILY
 SUMMARY:Lanche no trabalho (plano)
 DESCRIPTION:1 pote de iogurte natural (170 g) · Morangos picados (100 g\, cerca de 7 unidades) · ½ colher de sopa de mel (8 g)
@@ -41,9 +41,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kellen-ce2188-ref2@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T123000
-DTEND;TZID=America/Sao_Paulo:20261202T124500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T123000
+DTEND;TZID=America/Sao_Paulo:20261203T124500
 RRULE:FREQ=DAILY
 SUMMARY:Almoço (plano)
 DESCRIPTION:4 colheres de sopa cheias de arroz (100 g) · 1 concha média de feijão (86 g) · 1 filé médio de frango (100 g) · 3 colheres de sopa cheias de legumes cozidos (75 g) · Salada de folhas (30 g\, pode repetir à vontade) · 2 colheres de chá de azeite ou óleo (8 g)
@@ -55,9 +55,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kellen-ce2188-ref3@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T160000
-DTEND;TZID=America/Sao_Paulo:20261202T161500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T160000
+DTEND;TZID=America/Sao_Paulo:20261203T161500
 RRULE:FREQ=DAILY
 SUMMARY:Lanche da tarde (plano)
 DESCRIPTION:1 pão francês (50 g) · 1 fatia média de queijo minas (30 g) · 1 maçã média (130 g)
@@ -69,9 +69,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kellen-ce2188-ref4@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T203000
-DTEND;TZID=America/Sao_Paulo:20261202T204500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T203000
+DTEND;TZID=America/Sao_Paulo:20261203T204500
 RRULE:FREQ=DAILY
 SUMMARY:Jantar (wrap) (plano)
 DESCRIPTION:2 rap10 (70 g) · 3 colheres de sopa cheias de frango desfiado (75 g) · 1 fatia média de queijo minas (30 g) · Salada de folhas (30 g\, pode repetir à vontade) · 2 rodelas de tomate (50 g)
@@ -83,9 +83,9 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kellen-ce2188-ref5@nutrilucas
-DTSTAMP:20261202T000000Z
-DTSTART;TZID=America/Sao_Paulo:20261202T220000
-DTEND;TZID=America/Sao_Paulo:20261202T221500
+DTSTAMP:20261203T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261203T220000
+DTEND;TZID=America/Sao_Paulo:20261203T221500
 RRULE:FREQ=DAILY
 SUMMARY:Ceia (plano)
 DESCRIPTION:1 copo de leite (200 ml)
@@ -97,7 +97,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:kellen-ce2188-relatorio@nutrilucas
-DTSTAMP:20261202T000000Z
+DTSTAMP:20261203T000000Z
 DTSTART;TZID=America/Sao_Paulo:20261206T190000
 DTEND;TZID=America/Sao_Paulo:20261206T191500
 RRULE:FREQ=WEEKLY;BYDAY=SU
