@@ -59,6 +59,18 @@ h3{font-size:28px;color:var(--dark);margin-bottom:16px;letter-spacing:-.01em}
 .faq p{color:var(--mut);margin-top:8px}
 footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 @media(max-width:640px){.about{grid-template-columns:1fr;padding:24px 22px 0}.about .ph{order:2;height:260px}.about .tx{padding-bottom:0}}
+
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}.cta a{text-decoration:none;font-weight:800;padding:14px 22px;border-radius:999px;font-size:15px}
+.cta .p{background:var(--dark);color:#fff}.cta .s{background:#fff;color:var(--dark);border:2px solid var(--acc)}
+.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;color:var(--mut)}.trust span:before{content:"✓ ";color:var(--brand);font-weight:800}
+.kind{display:inline-block;align-self:flex-start;background:var(--soft);color:var(--dark);font-weight:800;font-size:12px;letter-spacing:.06em;text-transform:uppercase;padding:5px 10px;border-radius:8px;margin-bottom:8px}
+.gar{text-align:center;font-size:13px;color:var(--mut);margin-top:10px}
+.shots{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:0 0 16px}.shots figure{margin:0}.shots img{width:100%;border-radius:10px;border:1px solid #e3e7e1;display:block;aspect-ratio:4/3;object-fit:cover}.shots figcaption{font-size:12px;color:var(--mut);margin-top:4px}
+.combo2{margin:26px 0 0;background:var(--white);border:2px solid var(--acc);border-radius:22px;padding:24px}
+.combo2 h3{margin-bottom:6px}.combo2 p{color:var(--mut)}
+.combo2 table{width:100%;border-collapse:collapse;margin:14px 0 16px;font-size:15px}.combo2 td{padding:9px 0;border-bottom:1px solid #eee}.combo2 td:last-child{text-align:right;white-space:nowrap}
+.combo2 s{color:var(--mut);margin-right:8px}.combo2 .tot td{font-weight:800;color:var(--dark);border-bottom:0;font-size:17px}
+.wa{position:fixed;right:16px;bottom:16px;background:#1f8f4e;color:#fff;text-decoration:none;font-weight:800;padding:13px 18px;border-radius:999px;box-shadow:0 8px 22px rgba(0,0,0,.18);font-size:14px;z-index:9}
 </style>
 </head>
 <body>
@@ -69,12 +81,15 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 <span class="tag">PARA NUTRICIONISTAS</span>
 <h1>Ferramentas que eu uso no meu consultório, prontas para o seu</h1>
 <p class="lead">Menos tempo calculando e montando plano. Mais tempo atendendo. Tudo com comida de verdade e acessível, do jeito que o paciente real come.</p>
+<div class="cta"><a class="p" href="#produtos">Ver os produtos ↓</a><a class="s" href="https://wa.me/5561992308296?text=Ol%C3%A1%2C%20vim%20pela%20loja%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20materiais">Tirar dúvida no WhatsApp</a></div>
+<div class="trust"><span>Pagamento único</span><span>Acesso imediato por e-mail</span><span>Garantia de 7 dias</span></div>
 </div>
 
-<div class="grid">
+<div class="grid" id="produtos">
 <div class="card">
 <img src="img/pack50.jpg" alt="Capa do Pack 50 Posts">
 <div class="in">
+<span class="kind">Posts para Instagram</span>
 <h2>Pack 50 Posts</h2>
 <div class="sub">Feed pronto para 10 semanas, editável no Canva</div>
 <ul>
@@ -85,11 +100,13 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 </ul>
 <div class="price"><b>R$ 14,90</b><span>pagamento único</span></div>
 <a class="btn" href="https://pay.kiwify.com.br/DCo16Jo">Quero os 50 posts</a>
+<div class="gar">Garantia de 7 dias · acesso imediato</div>
 </div>
 </div>
 <div class="card">
 <img src="img/plano-pronto.jpg" alt="Capa do produto Plano Pronto">
 <div class="in">
+<span class="kind">Modelo de plano + 16 cardápios</span>
 <h2>Plano Pronto</h2>
 <div class="sub">Modelo profissional editável + 16 dietas acessíveis</div>
 <ul>
@@ -100,13 +117,16 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 </ul>
 <div class="price"><b>R$ 19,90</b><span>pagamento único</span></div>
 <a class="btn" href="https://pay.kiwify.com.br/ihcuGZj">Quero o Plano Pronto</a>
+<div class="gar">Garantia de 7 dias · acesso imediato</div>
 </div>
 </div>
 <div class="card">
 <img src="img/adeus-mensalidade.jpg" alt="Capa do produto Adeus, Mensalidade">
 <div class="in">
+<span class="kind">Planilha de atendimento no Excel</span>
 <h2>Adeus, Mensalidade</h2>
 <div class="sub">Sistema de Nutrição completo no Excel</div>
+<div class="shots"><figure><img src="img/tela-formulas.jpg" alt="Tela da planilha com as 8 equações de gasto energético calculadas" loading="lazy"><figcaption>8 fórmulas calculadas</figcaption></figure><figure><img src="img/tela-pdf-paciente.jpg" alt="Plano do paciente gerado pela planilha" loading="lazy"><figcaption>Plano do paciente</figcaption></figure><figure><img src="img/tela-evolucao.jpg" alt="Aba de evolução com tabela e gráfico de peso" loading="lazy"><figcaption>Evolução com gráfico</figcaption></figure></div>
 <ul>
 <li>Anamnese, antropometria e 8 equações de gasto energético</li>
 <li>Macros, fibra e água calculados sozinhos</li>
@@ -129,11 +149,13 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 </details>
 <div class="price"><b>R$ 29,90</b><span>pagamento único</span></div>
 <a class="btn" href="https://pay.kiwify.com.br/NtaMJEr">Quero a planilha</a>
+<div class="gar">Garantia de 7 dias · acesso imediato</div>
 </div>
 </div>
 <div class="card">
 <img src="img/agenda-inteligente.jpg" alt="Capa do app Agenda Inteligente">
 <div class="in">
+<span class="kind">App de agendamento com Pix</span>
 <h2>Agenda Inteligente</h2>
 <div class="sub">App de agendamento com controle de pagamento</div>
 <ul>
@@ -145,11 +167,25 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 </ul>
 <div class="price"><b>R$ 37,90</b><span>pagamento único</span></div>
 <a class="btn" href="https://pay.kiwify.com.br/jvFSS0d">Quero a Agenda</a>
+<div class="gar">Garantia de 7 dias · acesso imediato</div>
 </div>
 </div>
 </div>
 
-<div class="combo"><div class="ic">+</div><div><b>Leve junto e economize:</b> no checkout de qualquer produto, os outros aparecem com desconto para você adicionar com um clique.</div></div>
+<div class="combo2">
+<span class="tag">COMBO COMPLETO</span>
+<h3>Leve os 4 e economize R$ 23,00</h3>
+<p>Comece pela planilha. No checkout, os outros aparecem com desconto para você marcar com um clique.</p>
+<table>
+<tr><td>Adeus, Mensalidade (planilha)</td><td>R$ 29,90</td></tr>
+<tr><td>Plano Pronto</td><td><s>R$ 19,90</s>R$ 14,90</td></tr>
+<tr><td>Pack 50 Posts</td><td><s>R$ 14,90</s>R$ 9,90</td></tr>
+<tr><td>Agenda Inteligente</td><td><s>R$ 37,90</s>R$ 24,90</td></tr>
+<tr class="tot"><td>Total</td><td><s>R$ 102,60</s>R$ 79,60</td></tr>
+</table>
+<a class="btn" href="https://pay.kiwify.com.br/NtaMJEr">Montar meu combo</a>
+<div class="gar">Garantia de 7 dias · pagamento único</div>
+</div>
 
 <section class="bonus">
 <h3>Alguns dos posts prontos</h3>
@@ -178,7 +214,8 @@ footer{padding:44px 0 36px;color:var(--mut);font-size:13px;text-align:center}
 <details><summary>E se eu me arrepender?</summary><p>Você tem 7 dias, a partir da compra, para pedir o reembolso pela própria Kiwify.</p></details>
 </section>
 
-<footer>Nutricionista Lucas Rodrigues · CRN-1 15.957 · <a href="https://www.instagram.com/nutri.lucasrodrigues/">@nutri.lucasrodrigues</a><br>Materiais com licença de uso individual. Proibida a revenda ou distribuição.</footer>
+<footer>Nutricionista Lucas Rodrigues · CRN-1 15.957 · <a href="https://www.instagram.com/nutri.lucasrodrigues/">@nutri.lucasrodrigues</a> · <a href="https://wa.me/5561992308296?text=Ol%C3%A1%2C%20vim%20pela%20loja%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20materiais">WhatsApp</a><br>Materiais com licença de uso individual. Proibida a revenda ou distribuição.</footer>
 </div>
+<a class="wa" href="https://wa.me/5561992308296?text=Ol%C3%A1%2C%20vim%20pela%20loja%20e%20tenho%20uma%20d%C3%BAvida%20sobre%20os%20materiais">WhatsApp</a>
 </body>
 </html>
