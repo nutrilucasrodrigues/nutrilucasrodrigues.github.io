@@ -1,0 +1,113 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nutrilucas//plano//PT
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:victor-76d01a-ref0@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T065000
+DTEND;TZID=America/Sao_Paulo:20261210T070500
+RRULE:FREQ=DAILY
+SUMMARY:Café antes da escola (plano)
+DESCRIPTION:¾ de copo de leite integral (150 ml) · 1 banana pequena (60 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do café antes da escola
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:victor-76d01a-ref1@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T083000
+DTEND;TZID=America/Sao_Paulo:20261210T084500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche da escola (plano)
+DESCRIPTION:1 pão francês (50 g) · 1 colher de chá de manteiga (5 g) · 1 ovo cozido (50 g) · 1 maçã pequena (110 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche da escola
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:victor-76d01a-ref2@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T120000
+DTEND;TZID=America/Sao_Paulo:20261210T121500
+RRULE:FREQ=DAILY
+SUMMARY:Almoço (plano)
+DESCRIPTION:4 colheres de sopa de arroz (100 g) · 1 concha pequena de feijão (80 g) · 1 e ½ colher de sopa de carne moída (35 g) · 2 colheres de sopa de batata sauté (70 g) · 1 colher de sopa de beterraba cozida (30 g) · 1 colher de sopa de cenoura cozida (30 g) · 1 potinho de gelatina comum pronta (120 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do almoço
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:victor-76d01a-ref3@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T163000
+DTEND;TZID=America/Sao_Paulo:20261210T164500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche antes do treino (plano)
+DESCRIPTION:1 fatia média de cuscuz (100 g) · 1 colher de chá de manteiga (5 g) · 1 fatia fina de queijo minas (20 g) · ¾ de copo de leite integral (150 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche antes do treino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:victor-76d01a-ref4@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T193000
+DTEND;TZID=America/Sao_Paulo:20261210T194500
+RRULE:FREQ=DAILY
+SUMMARY:Jantar (plano)
+DESCRIPTION:3 colheres de sopa de arroz (80 g) · ½ concha média de feijão (60 g) · 1 coxinha de frango sem pele (40 g) · 1 colher de servir de purê de batata (60 g) com 1 colher de chá de manteiga (5 g) · 1 colher de sopa de cenoura cozida (30 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do jantar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:victor-76d01a-ref5@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T213000
+DTEND;TZID=America/Sao_Paulo:20261210T214500
+RRULE:FREQ=DAILY
+SUMMARY:Ceia (plano)
+DESCRIPTION:1 copo de leite integral (200 ml) · 1 e ½ colher de sopa de aveia (15 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do ceia
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:victor-76d01a-relatorio@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261213T190000
+DTEND;TZID=America/Sao_Paulo:20261213T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Enviar meu relatório da semana para o Lucas
+DESCRIPTION:Abra o app e toque em Enviar meu relatório: https://nutrilucasrodrigues.github.io/p/victor-76d01a/
+URL:https://nutrilucasrodrigues.github.io/p/victor-76d01a/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora de enviar seu relatório da semana para o Lucas
+END:VALARM
+END:VEVENT
+END:VCALENDAR
