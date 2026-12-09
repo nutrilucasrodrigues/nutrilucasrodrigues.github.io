@@ -134,8 +134,17 @@ pages.append(pg('Sua avaliação', 'Como você está hoje', f'<p class="t">{rich
 def meal(m):
     return (f'<div class="meal"><div class="h">{e(m["h"])}</div><div><div class="n">{e(m["n"])}<small>{e(m.get("s",""))}</small></div><ul>'
             + ''.join(f'<li>{e(x)}</li>' for x in m['i']) + f'</ul><div class="troca"><b>Pode trocar:</b> {e(m["t"])}</div></div></div>')
-ms = D['refeicoes']; per = D.get('refeicoes_por_pagina', 3)
-chunks = [ms[i:i + per] for i in range(0, len(ms), per)]
+ms = D['refeicoes']
+AREA = 222  # mm úteis abaixo do título
+def mh(m): return 20 + 5.2 * len(m['i']) + 3.6 * math.ceil(len(m['t']) / 105)
+META_H = 16 + 5.6 * len(D['metas'])
+chunks, cur, used = [], [], 0.0
+for m in ms:
+    h = mh(m)
+    if cur and (used + h > AREA or len(cur) >= D.get('refeicoes_por_pagina', 4)): chunks.append(cur); cur, used = [], 0.0
+    cur.append(m); used += h
+if cur and used + META_H > AREA and len(cur) > 1: chunks.append(cur[:-1]); cur = cur[-1:]
+chunks.append(cur)
 for k, ch in enumerate(chunks):
     body = ''.join(meal(m) for m in ch)
     if k == len(chunks) - 1:
@@ -148,14 +157,14 @@ def grp(g):
     return (f'<div class="grp"><div class="hd"><b>{e(nome)}</b><span>{e(porc)}</span></div><table>' + ''.join(f'<tr><td>{e(a)}</td><td>{e(b)}</td></tr>' for a, b in linhas)
             + f'</table><div class="no">No plano: {e(no)}</div></div>')
 intro = '<p class="t">Cada linha vale <b>1 porção</b>. Você pode trocar um alimento por outro do <b>mesmo grupo</b>, na medida indicada, sem sair do plano. Assim dá para aproveitar a promoção do mercado e variar as refeições da semana.</p>'
-cap, cur, used, first = 30.0, [], 0.0, True
+cur, used, first = [], 0.0, True
 def flush():
     global cur, used, first
     if cur: pages.append(pg('Lista de substituições', 'Troque dentro do mesmo grupo', (intro if first else '') + ''.join(cur))); first = False
     cur, used = [], 0.0
 for g in D['grupos']:
-    h = 5.2 + len(g[2]) * 1.05
-    if cur and used + h > (cap - (3 if first else 0)): flush()
+    h = 24 + len(g[2]) * 6.2
+    if cur and used + h > AREA - (16 if first else 0): flush()
     cur.append(grp(g)); used += h
 flush()
 # orientações (4 cartões por página)

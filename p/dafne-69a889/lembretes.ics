@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nutrilucas//plano//PT
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:dafne-69a889-ref0@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T073000
+DTEND;TZID=America/Sao_Paulo:20261210T074500
+RRULE:FREQ=DAILY
+SUMMARY:Café da manhã (plano)
+DESCRIPTION:1 pão francês (50 g) com 1 colher de chá de manteiga (5 g) · 1 ovo mexido ou cozido (50 g) · 1 copo de leite integral com café (200 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do café da manhã
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-ref1@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T100000
+DTEND;TZID=America/Sao_Paulo:20261210T101500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche no trabalho (plano)
+DESCRIPTION:1 pote de iogurte natural (170 g) · Morangos picados (100 g\, cerca de 7 unidades) · ½ colher de sopa de mel (8 g) · 1 banana média (80 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche no trabalho
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-ref2@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T123000
+DTEND;TZID=America/Sao_Paulo:20261210T124500
+RRULE:FREQ=DAILY
+SUMMARY:Almoço (plano)
+DESCRIPTION:7 colheres de sopa de arroz (175 g) · 1 concha média de feijão (100 g) · 1 filé pequeno de frango (80 g) · 2 colheres de sopa de legumes cozidos (60 g) · Salada de folhas (pode repetir à vontade) · 2 colheres de chá de azeite ou óleo (8 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do almoço
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-ref3@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T153000
+DTEND;TZID=America/Sao_Paulo:20261210T154500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche da tarde (plano)
+DESCRIPTION:1 pão francês (50 g) com 1 colher de chá de manteiga (5 g) · 1 ovo cozido (50 g) · 1 maçã média (130 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche da tarde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-ref4@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T181500
+DTEND;TZID=America/Sao_Paulo:20261210T183000
+RRULE:FREQ=DAILY
+SUMMARY:Antes do treino (plano)
+DESCRIPTION:1 banana média (80 g) · 1 colher de sopa de aveia (10 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do antes do treino
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-ref5@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T210000
+DTEND;TZID=America/Sao_Paulo:20261210T211500
+RRULE:FREQ=DAILY
+SUMMARY:Shake caseiro (plano)
+DESCRIPTION:1 copo de leite integral (200 ml) · 1 banana média (80 g) · 2 colheres de sopa de aveia (20 g) · 1 colher de sopa rasa de mel (10 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do shake caseiro
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-ref6@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261210T230000
+DTEND;TZID=America/Sao_Paulo:20261210T231500
+RRULE:FREQ=DAILY
+SUMMARY:Jantar (wrap) (plano)
+DESCRIPTION:2 rap10 (70 g) · 2 colheres de sopa cheias de frango desfiado (50 g) · 1 fatia média de queijo minas (30 g) · Salada de folhas (pode repetir à vontade)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do jantar (wrap)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dafne-69a889-relatorio@nutrilucas
+DTSTAMP:20261210T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261213T190000
+DTEND;TZID=America/Sao_Paulo:20261213T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Enviar meu relatório da semana para o Lucas
+DESCRIPTION:Abra o app e toque em Enviar meu relatório: https://nutrilucasrodrigues.github.io/p/dafne-69a889/
+URL:https://nutrilucasrodrigues.github.io/p/dafne-69a889/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora de enviar seu relatório da semana para o Lucas
+END:VALARM
+END:VEVENT
+END:VCALENDAR
