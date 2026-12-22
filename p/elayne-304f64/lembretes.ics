@@ -1,0 +1,99 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nutrilucas//plano//PT
+CALSCALE:GREGORIAN
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:elayne-304f64-ref1@nutrilucas
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T071500
+DTEND;TZID=America/Sao_Paulo:20261222T073000
+RRULE:FREQ=DAILY
+SUMMARY:Café da manhã (plano)
+DESCRIPTION:1 pão francês (50 g) · 2 ovos mexidos ou cozidos (100 g) · 1 banana média (80 g) · 1 copo americano de café com leite integral (150 ml de leite)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do café da manhã
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elayne-304f64-ref2@nutrilucas
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T100000
+DTEND;TZID=America/Sao_Paulo:20261222T101500
+RRULE:FREQ=DAILY
+SUMMARY:Lanche da manhã (plano)
+DESCRIPTION:1 pote de iogurte natural (170 g) · 2 colheres de sopa de aveia (20 g) · 1 maçã média (130 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do lanche da manhã
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elayne-304f64-ref3@nutrilucas
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T123000
+DTEND;TZID=America/Sao_Paulo:20261222T124500
+RRULE:FREQ=DAILY
+SUMMARY:Almoço (plano)
+DESCRIPTION:Salada à vontade (alface\, tomate\, pepino) · 5 colheres de sopa cheias de arroz (125 g) · 1 concha média de feijão (100 g): do refeitório\, feito na hora ou pronto de sachê · 1 filé médio de frango grelhado ou desfiado (100 g)\, ou 1 lata de atum · 3 colheres de sopa de legumes (60 g): seleta congelada no micro-ondas\, cenoura ralada ou tomate e pepino · 1 colher de chá de azeite ou óleo (5 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do almoço
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elayne-304f64-ref4@nutrilucas
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T160000
+DTEND;TZID=America/Sao_Paulo:20261222T161500
+RRULE:FREQ=DAILY
+SUMMARY:Vitamina da tarde (plano)
+DESCRIPTION:1 copo de leite integral (200 ml) · 1 dose de whey (30 g\, o seu de chocolate) · 1 banana média (80 g) · 2 colheres de sopa de aveia (20 g)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do vitamina da tarde
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elayne-304f64-ref5@nutrilucas
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261222T193000
+DTEND;TZID=America/Sao_Paulo:20261222T194500
+RRULE:FREQ=DAILY
+SUMMARY:Jantar (plano)
+DESCRIPTION:6 colheres de sopa cheias de arroz (150 g)\, o mesmo da marmita · 1 lata de sardinha escorrida (84 g)\, direto da lata · Tomate e pepino ou vinagrete à vontade · 1 colher de chá de azeite (3 ml)
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora do jantar
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:elayne-304f64-relatorio@nutrilucas
+DTSTAMP:20261222T000000Z
+DTSTART;TZID=America/Sao_Paulo:20261227T190000
+DTEND;TZID=America/Sao_Paulo:20261227T191500
+RRULE:FREQ=WEEKLY;BYDAY=SU
+SUMMARY:Enviar meu relatório da semana para o Lucas
+DESCRIPTION:Abra o app e toque em Enviar meu relatório: https://nutrilucasrodrigues.github.io/p/elayne-304f64/
+URL:https://nutrilucasrodrigues.github.io/p/elayne-304f64/
+BEGIN:VALARM
+TRIGGER:PT0M
+ACTION:DISPLAY
+DESCRIPTION:Hora de enviar seu relatório da semana para o Lucas
+END:VALARM
+END:VEVENT
+END:VCALENDAR
